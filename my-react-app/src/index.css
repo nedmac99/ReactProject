@@ -1,0 +1,41 @@
+/** {
+    border: 1.5px solid red;
+}*/
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid hsl(0, 0%, 80%);
+    border-radius: 10px;
+    box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+    width: 100%;
+    padding: 24px 20px;
+    min-height: 90px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.header h1 {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+}
+
+
+
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.navbar li {
+    display: inline-block;
+}
